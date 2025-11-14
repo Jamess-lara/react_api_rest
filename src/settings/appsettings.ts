@@ -1,3 +1,3 @@
 export const appsettings = {
-    apiURL: "https://localhost:7270/api/"
+    apiURL: "https://localhost:7270/api/Employees/"
 }

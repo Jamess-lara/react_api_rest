@@ -1,6 +1,7 @@
 export interface IEmpleado {
-    idEmpleado?: number,
-    nombre: string,
-    correo: string,
-    sueldo: number
+    idEmpleado?: string,
+    name: string,
+    email: string,
+    phone?: string,
+    salary: number
 }
